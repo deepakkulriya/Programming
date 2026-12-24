@@ -16,6 +16,6 @@ def main():
     print("",Result," is greater")
 
 if __name__ == "__main__":
-    main()####
+    main()
 
     
