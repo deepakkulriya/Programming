@@ -2,7 +2,7 @@
 #
 #   Accept one numbers and print cube of that number
 #
-############################################################
+########################################################
 
 def Cube(No):
     return No * No * No

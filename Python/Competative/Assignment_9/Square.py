@@ -2,7 +2,7 @@
 #
 #   Accept one numbers and print square of that number
 #
-############################################################
+########################################################
 
 def Square(No):
     return No * No
