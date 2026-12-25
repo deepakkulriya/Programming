@@ -7,8 +7,8 @@
 def Reverse(No):
     Ret = []
     
-    for i in range(len(No),0,-1):
-        Ret.append(i)
+    for i in range(len(No)-1,-1,-1):
+        Ret.append(No[i])
 
     return Ret
         
