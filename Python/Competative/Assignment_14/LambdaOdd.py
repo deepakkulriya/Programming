@@ -5,12 +5,12 @@
 #
 ########################################################
 
-Even = lambda A : A % 2 != 0
+Odd = lambda A : A % 2 != 0
 
 def main():
     Value = int(input("Enter first number : "))
 
-    Result = Even(Value)
+    Result = Odd(Value)
 
     if Result == True:
         print("Number",Value,"is odd")
