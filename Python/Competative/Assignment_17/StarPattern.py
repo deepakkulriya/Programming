@@ -10,7 +10,6 @@
 #######################################################################
 
 def Pattern(No):
-
     for i in range(No):
         for j in range(No):
             print("*",end="  ")
